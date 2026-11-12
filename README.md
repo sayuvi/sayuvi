@@ -1,8 +1,10 @@
+<h1 align=center>hey there 🐦‍🔥</p>
+  
+---
+
 <div align="center">
   <img height="380" src="https://raw.githubusercontent.com/nehrom-dev/nehrom-dev/refs/heads/main/h.jpg"  />
 </div>
-
-###
 
 <div align="center">
   <a href="https://discord.com/users/729382348524617738" target="_blank">
@@ -11,7 +13,7 @@
   <a href="https://www.twitch.tv/nehromk" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitch logo"  />
   </a>
-  <a href="https://www.youtube.com/@nehrom.k" target="_blank">
+  <a href="https://www.youtube.com/@nehromk" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
   </a>
   <a href="https://gitlab.com/nehrom-dev" target="_blank">
@@ -19,29 +21,16 @@
   </a>
 </div>
 
-###
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=nehrom-dev.nehrom-dev&"  />
-</div>
 
-###
+### 🪶  About Me
 
-<h1 align="left">hey there 🌃</h1>
+I'm `Kirill` from Ukraine 🇺🇦
+- ✨ I’m a `Robotics Software Developer` specializing in archaeological research and robotic field exploration.
+- 🎯 I'm currently learning `cybersecurity` and secure software architecture.
+- 🦠 In my free time I explore `vulnerabilities`, automate security workflows.
 
-###
-
-<h3 align="left">🪶  About Me</h3>
-
-###
-
-<p align="left">I'm Kirill from Ukraine 🇺🇦<br><br>- ✨ I’m a Robotics Software Developer specializing in archaeological research and robotic field exploration.<br>- 🎯 I'm currently learning cybersecurity and secure software architecture<br>- 🦠 In my free time I explore vulnerabilities, automate security workflows</p>
-
-###
-
-<h3 align="left">⚙️ Language and tools</h3>
-
-###
+### ⚙️ Language and tools
 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
@@ -70,5 +59,3 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=linux" height="40" alt="linux logo"  />
 </div>
-
-###
